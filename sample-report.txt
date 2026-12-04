@@ -1,0 +1,4 @@
+Healthcare Application Platform
+Sample Report
+Environment: Demonstration
+This document contains synthetic test data only.
